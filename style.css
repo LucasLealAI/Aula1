@@ -1,0 +1,76 @@
+p{
+    border-radius: 20px;
+    box-shadow: 10px 5px 10px grey;
+    display: inline;
+}
+
+.solid{
+    border-style: solid;
+}
+
+.dotted{
+    border-style: dotted;
+}
+
+.dashed{
+    border-style: dashed;
+}
+
+.double{
+    border-style: double;
+}
+
+#d1{
+    background-color: lightgreen;
+    width: 300px;
+    height: 150px;
+    border: dotted 5px blue;
+    padding: 30px;
+}
+
+#d2{
+    display: inline;
+}
+
+#s1{
+    display: block;
+}
+
+.azul{
+    background-color: blue;
+}
+
+.verde{
+    background-color: green;
+}
+
+.vermelho{
+    background-color: red;
+}
+
+.inline{
+    display: inline;
+}
+
+.padding_10{
+    padding:10px
+}
+
+#d3{
+    position: relative;
+    top: 40px;
+    left: 30px;
+}
+
+#d4{
+    position: absolute;
+    top:40px;
+    left: 40px;
+    z-index: -1
+}
+
+#d5{
+    position:fixed;
+    bottom: 0px;
+    right: 0px;
+}
